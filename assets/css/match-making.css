@@ -1,0 +1,207 @@
+body {
+  background: white;
+}
+
+.new-match-form-inner {
+  background: #f0f2f5;
+  margin-top: 20px;
+  border-radius: 5px;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+}
+.form-header {
+  padding: 10px;
+  background: white;
+  border-radius: 5px 5px 0 0;
+  /* box-shadow: 0 1px 5px rgb(0 0 0 / 0.2); */
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.form-header h4 {
+  font-family: var(--roboto);
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.form-body {
+  padding: 20px 10px;
+  /* min-height: calc(100vh - 167px); */
+  /* margin-bottom: 66px; */
+}
+.form-footer {
+  padding: 10px;
+  background-color: white;
+  border-radius: 0 0 5px 5px;
+  -webkit-border-radius: 0 0 5px 5px;
+  -moz-border-radius: 0 0 5px 5px;
+  -ms-border-radius: 0 0 5px 5px;
+  -o-border-radius: 0 0 5px 5px;
+  /* position: fixed;
+  width: 100%;
+  margin: 0 -12px;
+  bottom: 0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3); */
+}
+
+.form-footer button {
+  margin-left: auto;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  border: none;
+  outline: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  min-width: 100px;
+  background-color: var(--primaryBlueColor);
+  transition: 0.3s all ease;
+  -webkit-transition: 0.3s all ease;
+  -moz-transition: 0.3s all ease;
+  -ms-transition: 0.3s all ease;
+  -o-transition: 0.3s all ease;
+  border-radius: 25px;
+  -webkit-border-radius: 25px;
+  -moz-border-radius: 25px;
+  -ms-border-radius: 25px;
+  -o-border-radius: 25px;
+  color: white;
+}
+.form-footer button:hover {
+  background-color: var(--blueBtnHoverColor);
+}
+.steps {
+  width: 100%;
+  margin: auto 0;
+}
+.step {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+}
+
+.form-control {
+  width: calc(calc(100% - 10px) / 2);
+}
+.back-button {
+  border: none;
+  outline: none;
+  background: none;
+  padding-right: 10px;
+  margin: -10px 0 -10px -10px;
+  padding: 10px;
+}
+.back-button i {
+  font-size: 20px;
+}
+.form-header {
+  gap: 10px;
+}
+.game-mode label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+  transition: 0.3s all ease;
+  -webkit-transition: 0.3s all ease;
+  -moz-transition: 0.3s all ease;
+  -ms-transition: 0.3s all ease;
+  -o-transition: 0.3s all ease;
+}
+.game-mode label:hover {
+  cursor: pointer;
+}
+.select-game {
+  flex-direction: column;
+}
+.search-team .form-control,
+.select-game .form-control {
+  width: 100%;
+}
+.select-game .form-control label {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 7px 10px;
+  border-radius: 2px;
+  -webkit-border-radius: 2px;
+  -moz-border-radius: 2px;
+  -ms-border-radius: 2px;
+  -o-border-radius: 2px;
+  transition: 0.3s all ease;
+  -webkit-transition: 0.3s all ease;
+  -moz-transition: 0.3s all ease;
+  -ms-transition: 0.3s all ease;
+  -o-transition: 0.3s all ease;
+}
+.select-game .form-control label:hover {
+  cursor: pointer;
+  background-color: #5b7be7;
+  color: white;
+}
+.select-game .form-control input {
+  display: none;
+}
+.select-game .form-control .fa-chess {
+  width: 24px;
+  margin-right: 10px;
+}
+.game-mode input:checked ~ label,
+.select-game input:checked ~ label {
+  background-color: #5b7be7;
+  color: white;
+}
+
+.search-team input {
+  width: 100%;
+  padding: 10px;
+  background-color: white;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  line-height: 24px;
+  border-bottom: 1px solid transparent;
+}
+
+.suggested-list {
+  position: absolute;
+  top: 100%;
+  width: 100%;
+  padding: 10px;
+  background-color: white;
+}
+
+.suggested-list ul {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: column;
+  gap: 10px;
+}
+.suggested-list ul li {
+  padding: 10px 10px 10px 0;
+  color: #727272;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  transition: 0.3s all ease;
+  -webkit-transition: 0.3s all ease;
+  -moz-transition: 0.3s all ease;
+  -ms-transition: 0.3s all ease;
+  -o-transition: 0.3s all ease;
+}
+.suggested-list ul li.active,
+.suggested-list ul li:hover {
+  color: #000;
+}
+
+.suggested-list ul li:hover {
+  cursor: pointer;
+}
+
+.search-team .form-control.active input {
+  border-color: rgba(0, 0, 0, 0.2);
+}

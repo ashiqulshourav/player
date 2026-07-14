@@ -1,0 +1,120 @@
+body {
+  background-color: white;
+}
+.cover-photo img {
+  object-position: unset;
+}
+.team-info-list {
+  padding: 20px 12px 10px 12px;
+  margin: 0 -12px 20px -12px;
+  border-bottom: 5px solid var(--borderColor);
+}
+.team-info-list > ul > li {
+  padding-left: 34px;
+  position: relative;
+}
+.team-info-list > ul > li:not(:last-child) {
+  margin-bottom: 5px;
+}
+.team-info-list > ul > li a {
+  color: black;
+  font-weight: 600;
+}
+.team-info-list > ul > li > i {
+  color: var(--graniteGray);
+  width: 24px;
+  height: 21px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 5px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.team-sec-title {
+  font-weight: 500;
+  font-size: 18px;
+  margin: 0 -12px 0 -12px;
+  padding: 0 12px 10px 12px;
+  display: block;
+  box-shadow: rgba(33, 35, 38, 0.3) 0px 10px 10px -10px;
+}
+.last-stats {
+  display: inline-block;
+}
+.last-stats ul {
+  flex-wrap: nowrap;
+  display: flex;
+  gap: 5px;
+}
+.last-stats li {
+  display: flex;
+}
+.last-stats .icon {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  background-color: #3aa757;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: white;
+}
+.last-stats .lose {
+  background-color: #ea4335;
+}
+.last-stats .draw {
+  background-color: #9aa0a6;
+}
+.last-stats .icon i {
+  margin-top: 2px;
+}
+.team-name {
+  margin-bottom: 15px;
+}
+.team-name h1 {
+  font-family: var(--roboto);
+  font-size: 24px;
+  line-height: 29px;
+  padding-bottom: 3px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.team-all-player .img-box img,
+.team-all-player .img-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+.team-all-player .img-box img {
+  object-fit: cover;
+}
+
+.team-all-player .left {
+  width: calc(100% - 174px);
+  gap: 10px;
+  padding-right: 5px;
+}
+.team-all-player .right {
+  width: 174px;
+  padding-left: 5px;
+}
+
+.player-info-titles span {
+  font-size: 12px;
+  color: #70567a;
+  text-transform: capitalize;
+  font-family: var(--roboto);
+  line-height: 16px;
+}

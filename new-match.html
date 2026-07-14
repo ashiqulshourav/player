@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Stylesheet start -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./assets/css/match-making.css" />
+    <!-- Stylesheet end -->
+    <title>Match Making - Player</title>
+  </head>
+  <body>
+    <!-- Header start -->
+    <header>
+      <div class="container-fluid header-fluid">
+        <div class="container relative h-40">
+          <!-- Buttons of pages start -->
+          <div class="header-btns fixed top-0 left-0 w-100 flex nowrap">
+            <a href="index.html"><i class="fa-solid fa-house"></i></a>
+            <a href="team.html"><i class="fa-solid fa-user-group"></i></a>
+            <a href="ranks.html"><i class="fa-solid fa-ranking-star"></i></a>
+            <a href="profile.html"><i class="fa-solid fa-user"></i></a>
+            <a href="settings.html"><i class="fa-solid fa-sliders"></i></a>
+          </div>
+          <!-- Buttons of pages end -->
+        </div>
+      </div>
+    </header>
+    <!-- Header End -->
+    <!-- Main Content start -->
+    <main>
+      <div class="container-fluid">
+        <div class="container">
+          <div class="make-a-match">
+            <div class="make-a-match-inner">
+              <form action="#">
+                <div class="new-match-form">
+                  <div class="new-match-form-inner">
+                    <div class="form-header flex nowrap align-center">
+                      <button class="back-button">
+                        <i class="fa-solid fa-arrow-left"></i>
+                      </button>
+                      <h4>Select your game mode</h4>
+                    </div>
+                    <div class="form-body flex nowrap">
+                      <div class="steps">
+                        <div class="step game-mode" id="step-1">
+                          <div class="form-control">
+                            <input
+                              type="radio"
+                              name="game-mode"
+                              id="self"
+                              class="hide"
+                            />
+                            <label for="self">
+                              <i class="fa-solid fa-user"></i>
+                              self</label
+                            >
+                          </div>
+                          <div class="form-control">
+                            <input
+                              type="radio"
+                              name="game-mode"
+                              id="team"
+                              class="hide"
+                            />
+                            <label for="team">
+                              <i class="fa-solid fa-users"></i>
+                              Team
+                            </label>
+                          </div>
+                        </div>
+                        <div
+                          class="step select-game"
+                          id="step-2"
+                          style="display: none"
+                        >
+                          <div class="form-control">
+                            <input
+                              type="radio"
+                              name="selected-game"
+                              id="cricket"
+                            />
+                            <label for="cricket"
+                              ><i class="cricket"></i> Cricket</label
+                            >
+                          </div>
+                          <div class="form-control">
+                            <input
+                              type="radio"
+                              name="selected-game"
+                              id="football"
+                            />
+                            <label for="football"
+                              ><i class="football"></i> football</label
+                            >
+                          </div>
+                          <div class="form-control">
+                            <input
+                              type="radio"
+                              name="selected-game"
+                              id="badminton"
+                            />
+                            <label for="badminton"
+                              ><i class="badminton"></i> badminton</label
+                            >
+                          </div>
+                          <div class="form-control">
+                            <input
+                              type="radio"
+                              name="selected-game"
+                              id="chess"
+                            />
+                            <label for="chess"
+                              ><i class="fa-solid fa-chess"></i> chess</label
+                            >
+                          </div>
+                        </div>
+                        <div
+                          class="step search-team"
+                          id="step-3"
+                          style="display: none"
+                        >
+                          <div class="form-control relative">
+                            <input
+                              type="text"
+                              placeholder="username or name"
+                              id="searchTeam"
+                            />
+                            <div class="suggested-list" style="display: none">
+                              <ul>
+                                <li class="active">Nimpat Team</li>
+                                <li>Soikot Team</li>
+                                <li>Jishan Team</li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="form-footer flex">
+                      <button type="submit" disabled>Next</button>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Main Content end -->
+    <!-- Footer start -->
+    <footer></footer>
+    <!-- Footer end -->
+
+    <!-- Custom Script -->
+    <script src="./assets/js/jquery.min.js"></script>
+    <script src="./assets/js/app.js"></script>
+  </body>
+</html>

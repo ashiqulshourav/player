@@ -1,0 +1,14 @@
+body {
+  background-color: var(--borderColor);
+}
+.container-fluid {
+  background-color: white;
+}
+
+.pro-info-fluid {
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+.pro-info {
+  gap: 5px;
+}
